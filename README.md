@@ -519,6 +519,7 @@ A number of other survey papers on VLA models, embodied AI, robotics, etc. are a
 * **ProgPrompt**: "ProgPrompt: Generating Situated Robot Task Plans using Large Language Models", *ICRA, 2023* [[Paper](http://arxiv.org/abs/2209.11302v1)][[Website](https://progprompt.github.io/)][[Code](https://github.com/NVlabs/progprompt-vh)]
 <!-- DBLP:journals/corr/abs-2404-10220, Closed-Loop Open-Vocabulary Mobile Manipulation with GPT-4V -->
 * **COME-robot**: "Closed-Loop Open-Vocabulary Mobile Manipulation with GPT-4V", *arXiv, Apr 2024* [[Paper](https://arxiv.org/abs/2404.10220)][[Website](https://come-robot.github.io)]
+* **OpenRUA**: "OpenRUA: Robot-Use Agents Are Zero-Shot Visuomotor Policies", *arXiv, Oct 2026* [[Paper](https://arxiv.org/abs/2610.02459)][[Website](https://openrua.sh/)][[Code](https://github.com/terminalworld/OpenRUA)]
 
 
 ## Related Surveys
