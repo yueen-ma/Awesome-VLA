@@ -135,6 +135,8 @@ There are many other lists related to Embodied AI that are actively being update
     https://github.com/MilkClouds/awesome-vla-study
 *   **Physical AI Atlas**  
     https://github.com/PlbKin190/physical-ai-atlas-data
+*   **Awesome Embodied AI**<br>
+    https://github.com/fendouai/awesome-embodied-ai
 
 ### Related Surveys
 A number of other survey papers on VLA models, embodied AI, robotics, etc. are also available:
