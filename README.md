@@ -564,6 +564,7 @@ A number of other survey papers on VLA models, embodied AI, robotics, etc. are a
 
 <!-- v5-TODO -->
 * **DexGraspVLA**: "DexGraspVLA: A Vision-Language-Action Framework Towards General Dexterous Grasping", *arXiv, Feb 2025* [[Paper](https://arxiv.org/abs/2502.20900)][[Website](https://dexgraspvla.github.io)][[Code](https://github.com/Psi-Robot/DexGraspVLA)]
+* **Ego2Dex**: "Ego2Dex: Learning Dexterous Manipulation through Shared Human-Robot Hand Latents", *arXiv, Dec 2026* [[Paper](https://arxiv.org/abs/2612.39252)][[Website](https://robbyant-research.github.io/Ego2Dex/)][[Code](https://github.com/robbyant-research/Ego2Dex)]
 
 ## Citation
 Thank you for your interest! If you find our work helpful, please consider citing us with:
