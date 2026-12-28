@@ -34,6 +34,7 @@ If you find this repository useful, please consider [citing](#citation), staring
   - [Trends](#trends)
   - [VLA Development Platforms](#vla-development-platforms)
   - [Related Repositories](#related-repositories)
+  - [Other Tools & Resources](#other-tools--resources)
   - [Related Surveys](#related-surveys)
 - [Taxonomy](#taxonomy)
 - [Components of VLA](#components-of-vla)
@@ -109,8 +110,6 @@ The raw data for these visualizations are available in the `data` folder:
     https://github.com/starVLA/starVLA
 *   **EmbodiChain**  
     https://github.com/DexForce/EmbodiChain
-*   **DDBR (robo_vlm_qc)**  
-    https://github.com/LVultimatefun/DDBR
 
 ### Related Repositories
 There are many other lists related to Embodied AI that are actively being updated. You may also want to check them out:
@@ -133,6 +132,12 @@ There are many other lists related to Embodied AI that are actively being update
     https://github.com/jingyi0000/VLM_survey
 *   **Awesome VLA Study**  
     https://github.com/MilkClouds/awesome-vla-study
+
+### Other Tools & Resources
+Open-source utilities and directories relevant to VLA research and workflows (non-commercial / non-promotional):
+
+*   **DDBR (robo_vlm_qc)**  
+    https://github.com/LVultimatefun/DDBR
 *   **Physical AI Atlas**  
     https://github.com/PlbKin190/physical-ai-atlas-data
 
@@ -277,7 +282,7 @@ A number of other survey papers on VLA models, embodied AI, robotics, etc. are a
 
 ### Visual World Models
 * **WM4VLA**: "Real-Time VLAs with World Model Foresight", *AAAI, 2027* [[Paper](https://arxiv.org/abs/2612.17132)][[Website](https://wm4vla.github.io/)][[Code](https://github.com/ky-ji/WM4VLA)]
-* **ST-WAM**: "ST-WAM: Semantic-Temporal World Action Model for Robust Manipulation under Visual Distribution Shifts", *arXiv, 2026* [[Paper](https://arxiv.org/abs/2607.28993)][[Website](https://thu-wangmx.github.io/st-wam/)][[Code](https://github.com/Thu-WangMX/ST-WAM-Semantic-Temporal-World-Action-Model)]
+* **ST-WAM**: "ST-WAM: Semantic-Temporal World Action Model for Robust Manipulation under Visual Distribution Shifts", *arXiv, Jul 2026* [[Paper](https://arxiv.org/abs/2607.28993)][[Website](https://thu-wangmx.github.io/st-wam/)][[Code](https://github.com/Thu-WangMX/ST-WAM-Semantic-Temporal-World-Action-Model)]
 <!-- DBLP:conf/nips/XiangTGSWYH23, Language Models Meet World Models: Embodied Experiences Enhance Language Models -->
 * **E2WM**: "Language Models Meet World Models: Embodied Experiences Enhance Language Models", *NeurIPS, 2023* [[Paper](http://arxiv.org/abs/2305.10626v3)][[Code](https://github.com/Sfedfcv/redesigned-pancake)]
 <!-- DBLP:conf/icml/BruceDEPS0LMSAA24, Genie: Generative Interactive Environments -->
@@ -306,7 +311,7 @@ A number of other survey papers on VLA models, embodied AI, robotics, etc. are a
 ### Policy Steering
 * **V-GPS**: "Steering Your Generalists: Improving Robotic Foundation Models via Value Guidance", *CoRL, 2024* [[Paper](https://arxiv.org/abs/2410.13816)][[Website](https://nakamotoo.github.io/V-GPS)][[Code](https://github.com/nakamotoo/V-GPS)]
 * **RoboMonkey**: "RoboMonkey: Scaling Test-Time Sampling and Verification for Vision-Language-Action Models", *arXiv, Oct 2024* [[Paper](https://arxiv.org/abs/2506.17811)][[Website](https://robomonkey-vla.github.io)][[Code](https://github.com/robomonkey-vla/RoboMonkey)]
-* **VLA-Corrector**: "VLA-Corrector: Lightweight Detect-and-Correct Inference for Adaptive Action Horizon", *arXiv, Jul 2026* [[Paper](https://arxiv.org/abs/2607.01804)][[Website](https://zju-omniai.github.io/vla-corrector/)][[Code](https://github.com/ZJU-OmniAI/vla-corrector)]
+* **VLA-Corrector**: "VLA-Corrector: Lightweight Detect-and-Correct Inference for Adaptive Action Horizon", *NeurIPS, 2026* [[Paper](https://arxiv.org/abs/2607.01804)][[Website](https://zju-omniai.github.io/vla-corrector/)][[Code](https://github.com/ZJU-OmniAI/vla-corrector)]
 * **RL2-VLA**: "RL2-VLA: Adaptive RL Latent Compositional Steering with Test-Time Scaling for Vision-Language-Action Models", *arXiv, Jul 2026* [[Paper](https://arxiv.org/abs/2607.26991)][[Website](https://rl2-vla.github.io)][[Code](https://github.com/marmotlab/RL2-VLA)]
 * **ReStruct**: "Inference-Time Robot Behavior Steering through Physically-Aware Reconfiguration of Task-Structure", *CoRL, 2026* [[Paper](https://arxiv.org/abs/2606.26588)][[Website](https://pyywill.github.io/restruct-corl2026/)]
 
