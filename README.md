@@ -34,6 +34,7 @@ If you find this repository useful, please consider [citing](#citation), staring
   - [Trends](#trends)
   - [VLA Development Platforms](#vla-development-platforms)
   - [Related Repositories](#related-repositories)
+  - [Other Tools & Resources](#other-tools--resources)
   - [Related Surveys](#related-surveys)
 - [Taxonomy](#taxonomy)
 - [Components of VLA](#components-of-vla)
@@ -109,8 +110,6 @@ The raw data for these visualizations are available in the `data` folder:
     https://github.com/starVLA/starVLA
 *   **EmbodiChain**  
     https://github.com/DexForce/EmbodiChain
-*   **DDBR (robo_vlm_qc)**  
-    https://github.com/LVultimatefun/DDBR
 
 ### Related Repositories
 There are many other lists related to Embodied AI that are actively being updated. You may also want to check them out:
@@ -133,8 +132,18 @@ There are many other lists related to Embodied AI that are actively being update
     https://github.com/jingyi0000/VLM_survey
 *   **Awesome VLA Study**  
     https://github.com/MilkClouds/awesome-vla-study
+
+### Other Tools & Resources
+Open-source utilities and directories relevant to VLA research and workflows (non-commercial / non-promotional):
+
+*   **DDBR (robo_vlm_qc)**  
+    https://github.com/LVultimatefun/DDBR
 *   **Physical AI Atlas**  
     https://github.com/PlbKin190/physical-ai-atlas-data
+*   **Awesome Embodied AI**  
+    https://github.com/fendouai/awesome-embodied-ai
+*   **What moved**  
+    https://github.com/abdumutalipabay0/what-moved
 
 ### Related Surveys
 A number of other survey papers on VLA models, embodied AI, robotics, etc. are also available:
@@ -276,7 +285,8 @@ A number of other survey papers on VLA models, embodied AI, robotics, etc. are a
 * **LLM-DM**: "Leveraging Pre-trained Large Language Models to Construct and Utilize World Models for Model-based Task Planning", *NeurIPS, 2023* [[Paper](http://arxiv.org/abs/2305.14909v2)][[Website](https://guansuns.github.io/pages/llm-dm/)][[Code](https://github.com/GuanSuns/LLMs-World-Models-for-Planning)]
 
 ### Visual World Models
-* **ST-WAM**: "ST-WAM: Semantic-Temporal World Action Model for Robust Manipulation under Visual Distribution Shifts", *arXiv, 2026* [[Paper](https://arxiv.org/abs/2607.28993)][[Website](https://thu-wangmx.github.io/st-wam/)][[Code](https://github.com/Thu-WangMX/ST-WAM-Semantic-Temporal-World-Action-Model)]
+* **WM4VLA**: "Real-Time VLAs with World Model Foresight", *AAAI, 2027* [[Paper](https://arxiv.org/abs/2612.17132)][[Website](https://wm4vla.github.io/)][[Code](https://github.com/ky-ji/WM4VLA)]
+* **ST-WAM**: "ST-WAM: Semantic-Temporal World Action Model for Robust Manipulation under Visual Distribution Shifts", *arXiv, Jul 2026* [[Paper](https://arxiv.org/abs/2607.28993)][[Website](https://thu-wangmx.github.io/st-wam/)][[Code](https://github.com/Thu-WangMX/ST-WAM-Semantic-Temporal-World-Action-Model)]
 <!-- DBLP:conf/nips/XiangTGSWYH23, Language Models Meet World Models: Embodied Experiences Enhance Language Models -->
 * **E2WM**: "Language Models Meet World Models: Embodied Experiences Enhance Language Models", *NeurIPS, 2023* [[Paper](http://arxiv.org/abs/2305.10626v3)][[Code](https://github.com/Sfedfcv/redesigned-pancake)]
 <!-- DBLP:conf/icml/BruceDEPS0LMSAA24, Genie: Generative Interactive Environments -->
@@ -305,7 +315,7 @@ A number of other survey papers on VLA models, embodied AI, robotics, etc. are a
 ### Policy Steering
 * **V-GPS**: "Steering Your Generalists: Improving Robotic Foundation Models via Value Guidance", *CoRL, 2024* [[Paper](https://arxiv.org/abs/2410.13816)][[Website](https://nakamotoo.github.io/V-GPS)][[Code](https://github.com/nakamotoo/V-GPS)]
 * **RoboMonkey**: "RoboMonkey: Scaling Test-Time Sampling and Verification for Vision-Language-Action Models", *arXiv, Oct 2024* [[Paper](https://arxiv.org/abs/2506.17811)][[Website](https://robomonkey-vla.github.io)][[Code](https://github.com/robomonkey-vla/RoboMonkey)]
-* **VLA-Corrector**: "VLA-Corrector: Lightweight Detect-and-Correct Inference for Adaptive Action Horizon", *arXiv, Jul 2026* [[Paper](https://arxiv.org/abs/2607.01804)][[Website](https://zju-omniai.github.io/vla-corrector/)][[Code](https://github.com/ZJU-OmniAI/vla-corrector)]
+* **VLA-Corrector**: "VLA-Corrector: Lightweight Detect-and-Correct Inference for Adaptive Action Horizon", *NeurIPS, 2026* [[Paper](https://arxiv.org/abs/2607.01804)][[Website](https://zju-omniai.github.io/vla-corrector/)][[Code](https://github.com/ZJU-OmniAI/vla-corrector)]
 * **RL2-VLA**: "RL2-VLA: Adaptive RL Latent Compositional Steering with Test-Time Scaling for Vision-Language-Action Models", *arXiv, Jul 2026* [[Paper](https://arxiv.org/abs/2607.26991)][[Website](https://rl2-vla.github.io)][[Code](https://github.com/marmotlab/RL2-VLA)]
 * **ReStruct**: "Inference-Time Robot Behavior Steering through Physically-Aware Reconfiguration of Task-Structure", *CoRL, 2026* [[Paper](https://arxiv.org/abs/2606.26588)][[Website](https://pyywill.github.io/restruct-corl2026/)]
 
@@ -459,7 +469,6 @@ A number of other survey papers on VLA models, embodied AI, robotics, etc. are a
 <!-- v5-TODO -->
 * **InternVLA-M1**: "InternVLA-M1: A Spatially Guided Vision-Language-Action Framework for Generalist Robot Policy", *arXiv, Oct 2025* [[Paper](https://arxiv.org/abs/2510.13778)][[Website](https://internrobotics.github.io/internvla-m1.github.io/)][[Code](https://github.com/InternRobotics/InternVLA-M1)]
 * **ABot-M0**: "ABot-M0: VLA Foundation Model for Robotic Manipulation with Action Manifold Learning", *arXiv, Feb 2026* [[Paper](https://arxiv.org/abs/2602.11236)][[Website](https://amap-cvlab.github.io/ABot-Manipulation/)][[Code](https://github.com/amap-cvlab/ABot-Manipulation)]
-* **MetaFine**: "Evaluation-Guided Demonstration Refinement for Vision-Language-Action Policies: The Winning Entry in the MetaFine Open Competition", *CoRL Workshop, 2026* [[Paper](https://arxiv.org/abs/2610.36765)]
 
 ## High-level Task Planners
 
@@ -520,7 +529,7 @@ A number of other survey papers on VLA models, embodied AI, robotics, etc. are a
 * **ProgPrompt**: "ProgPrompt: Generating Situated Robot Task Plans using Large Language Models", *ICRA, 2023* [[Paper](http://arxiv.org/abs/2209.11302v1)][[Website](https://progprompt.github.io/)][[Code](https://github.com/NVlabs/progprompt-vh)]
 <!-- DBLP:journals/corr/abs-2404-10220, Closed-Loop Open-Vocabulary Mobile Manipulation with GPT-4V -->
 * **COME-robot**: "Closed-Loop Open-Vocabulary Mobile Manipulation with GPT-4V", *arXiv, Apr 2024* [[Paper](https://arxiv.org/abs/2404.10220)][[Website](https://come-robot.github.io)]
-* **OpenRUA**: "OpenRUA: Robot-Use Agents Are Zero-Shot Visuomotor Policies", *arXiv, Oct 2026* [[Paper](https://arxiv.org/abs/2610.02459)][[Website](https://openrua.sh/)][[Code](https://github.com/terminalworld/OpenRUA)]
+* **OpenRUA**: "OpenRUA: Robot-Use Agents Are Zero-Shot Visuomotor Policies", *ICLR, 2027* [[Paper](https://arxiv.org/abs/2610.02459)][[Website](https://openrua.sh/)][[Code](https://github.com/terminalworld/OpenRUA)]
 
 
 ## Related Surveys
@@ -548,6 +557,8 @@ A number of other survey papers on VLA models, embodied AI, robotics, etc. are a
 
 * **Mobility VLA**: "Mobility VLA: Multimodal Instruction Navigation with Long-Context VLMs and Topological Graphs", *CoRL, 2024* [[Paper](https://arxiv.org/abs/2407.07775)]
 
+* **MAI**: "Evaluation-Guided Demonstration Refinement for Vision-Language-Action Policies: The Winning Entry in the MetaFine Open Competition", *CoRL Workshop, 2026* [[Paper](https://arxiv.org/abs/2610.36765)]
+
 ### Humanoid Robot
 * **GR00T N1**: "GR00T N1: An Open Foundation Model for Generalist Humanoid Robots", *arXiv, Mar 2025* [[Paper](https://arxiv.org/abs/2503.14734)][[Code](https://github.com/NVIDIA/Isaac-GR00T)]
 
@@ -565,6 +576,7 @@ A number of other survey papers on VLA models, embodied AI, robotics, etc. are a
 
 <!-- v5-TODO -->
 * **DexGraspVLA**: "DexGraspVLA: A Vision-Language-Action Framework Towards General Dexterous Grasping", *arXiv, Feb 2025* [[Paper](https://arxiv.org/abs/2502.20900)][[Website](https://dexgraspvla.github.io)][[Code](https://github.com/Psi-Robot/DexGraspVLA)]
+* **Ego2Dex**: "Ego2Dex: Learning Dexterous Manipulation through Shared Human-Robot Hand Latents", *arXiv, Dec 2026* [[Paper](https://arxiv.org/abs/2612.39252)][[Website](https://robbyant-research.github.io/Ego2Dex/)][[Code](https://github.com/robbyant-research/Ego2Dex)]
 
 ## Citation
 Thank you for your interest! If you find our work helpful, please consider citing us with:
