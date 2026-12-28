@@ -142,6 +142,8 @@ Open-source utilities and directories relevant to VLA research and workflows (no
     https://github.com/PlbKin190/physical-ai-atlas-data
 *   **Awesome Embodied AI**  
     https://github.com/fendouai/awesome-embodied-ai
+*   **What moved**  
+    https://github.com/abdumutalipabay0/what-moved
 
 ### Related Surveys
 A number of other survey papers on VLA models, embodied AI, robotics, etc. are also available:
