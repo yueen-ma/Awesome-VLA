@@ -557,6 +557,8 @@ A number of other survey papers on VLA models, embodied AI, robotics, etc. are a
 
 * **Mobility VLA**: "Mobility VLA: Multimodal Instruction Navigation with Long-Context VLMs and Topological Graphs", *CoRL, 2024* [[Paper](https://arxiv.org/abs/2407.07775)]
 
+* **MAI**: "Evaluation-Guided Demonstration Refinement for Vision-Language-Action Policies: The Winning Entry in the MetaFine Open Competition", *CoRL Workshop, 2026* [[Paper](https://arxiv.org/abs/2610.36765)]
+
 ### Humanoid Robot
 * **GR00T N1**: "GR00T N1: An Open Foundation Model for Generalist Humanoid Robots", *arXiv, Mar 2025* [[Paper](https://arxiv.org/abs/2503.14734)][[Code](https://github.com/NVIDIA/Isaac-GR00T)]
 
