@@ -285,6 +285,7 @@ A number of other survey papers on VLA models, embodied AI, robotics, etc. are a
 * **LLM-DM**: "Leveraging Pre-trained Large Language Models to Construct and Utilize World Models for Model-based Task Planning", *NeurIPS, 2023* [[Paper](http://arxiv.org/abs/2305.14909v2)][[Website](https://guansuns.github.io/pages/llm-dm/)][[Code](https://github.com/GuanSuns/LLMs-World-Models-for-Planning)]
 
 ### Visual World Models
+* **Gamma-Zero**: "Gamma-Zero (γ₀): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation", *arXiv, Dec 2026* [[Paper](https://arxiv.org/abs/2612.44265)][[Website](https://gamma0-robotics.github.io/)][[Code](https://github.com/Gamma-Robot/Gamma-Zero)]
 * **WM4VLA**: "Real-Time VLAs with World Model Foresight", *AAAI, 2027* [[Paper](https://arxiv.org/abs/2612.17132)][[Website](https://wm4vla.github.io/)][[Code](https://github.com/ky-ji/WM4VLA)]
 * **ST-WAM**: "ST-WAM: Semantic-Temporal World Action Model for Robust Manipulation under Visual Distribution Shifts", *arXiv, Jul 2026* [[Paper](https://arxiv.org/abs/2607.28993)][[Website](https://thu-wangmx.github.io/st-wam/)][[Code](https://github.com/Thu-WangMX/ST-WAM-Semantic-Temporal-World-Action-Model)]
 <!-- DBLP:conf/nips/XiangTGSWYH23, Language Models Meet World Models: Embodied Experiences Enhance Language Models -->
