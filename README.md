@@ -318,6 +318,7 @@ A number of other survey papers on VLA models, embodied AI, robotics, etc. are a
 * **VLA-Corrector**: "VLA-Corrector: Lightweight Detect-and-Correct Inference for Adaptive Action Horizon", *NeurIPS, 2026* [[Paper](https://arxiv.org/abs/2607.01804)][[Website](https://zju-omniai.github.io/vla-corrector/)][[Code](https://github.com/ZJU-OmniAI/vla-corrector)]
 * **RL2-VLA**: "RL2-VLA: Adaptive RL Latent Compositional Steering with Test-Time Scaling for Vision-Language-Action Models", *arXiv, Jul 2026* [[Paper](https://arxiv.org/abs/2607.26991)][[Website](https://rl2-vla.github.io)][[Code](https://github.com/marmotlab/RL2-VLA)]
 * **ReStruct**: "Inference-Time Robot Behavior Steering through Physically-Aware Reconfiguration of Task-Structure", *CoRL, 2026* [[Paper](https://arxiv.org/abs/2606.26588)][[Website](https://pyywill.github.io/restruct-corl2026/)]
+* **ContrastFlow**: "Improving Generalist Policies via Contrastive Flow at Test-Time", *arXiv, Dec 2026* [[Paper](https://arxiv.org/abs/2612.27445)][[Website](https://contrastflow.github.io/)][[Code](https://github.com/dwipddalal/ContrastFlow)]
 
 
 ## Low-level Control Policies
